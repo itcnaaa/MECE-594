@@ -341,7 +341,7 @@ The Olist Brazilian E-Commerce Public Dataset is listed on Kaggle under [CC BY-N
 | Role | Responsibility | Contributor |
 |---|---|---|
 | Person 1 | Data preparation, feature engineering and upstream pipeline | Sina |
-| Person 2 | Conventional baseline modelling | Belinda |
+| Person 2 | Conventional baseline modelling | Kexin |
 | Person 3 | Advanced modelling, corrected evaluation, interpretation and Model Card | Mohammadhossein |
 | Person 4 | Business risk, ROI analysis, system architecture and responsible business use | Ana |
 
